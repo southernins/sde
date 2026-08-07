@@ -77,9 +77,9 @@ RUN if [ "$infection" = 'true' ]; then \
     fi
 
 # nvm install node will install the following version of node
-ARG NODE_VERSION='20.6.1'
+ARG NODE_VERSION='26.7.0'
 ARG NVM_DIR="/usr/local/nvm"
-ARG NVM_VERSION='0.39.5'
+ARG NVM_VERSION='0.40.6'
 
 # Install Node/NPM, using NVM
 RUN mkdir -p $NVM_DIR
