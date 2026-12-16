@@ -1,0 +1,51 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker compose config --no-interpolate*)",
+      "Bash(docker compose ps*)",
+      "Bash(docker compose logs*)",
+      "Bash(docker compose run --rm artisan test*)",
+      "Bash(docker compose run --rm artisan list*)",
+      "Bash(docker exec * php artisan test*)",
+      "Bash(docker exec * ./vendor/bin/phpunit*)",
+      "Bash(./scripts/smoke-check.sh*)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git show*)",
+      "Bash(git branch --list*)",
+      "Bash(git branch -a*)",
+      "Bash(git rev-parse*)",
+      "Bash(git ls-files*)",
+      "Read(./.env.example)"
+    ],
+    "deny": [
+      "Read(**/.env)",
+      "Read(**/.env.local)",
+      "Read(**/.env.*.local)",
+      "Read(**/.env.production)",
+      "Read(**/.env.staging)",
+      "Read(**/.env.testing)",
+      "Read(**/.env.backup)",
+      "Edit(**/.env)",
+      "Edit(**/.env.*)",
+      "Write(**/.env)",
+      "Write(**/.env.*)",
+      "Bash(cat *.env)",
+      "Bash(cat *.env.*)",
+      "Bash(* .env)",
+      "Bash(* .env *)",
+      "Bash(aws:*)",
+      "Bash(aws *)",
+      "Bash(eb:*)",
+      "Bash(eb *)",
+      "Bash(docker compose run build*)",
+      "Bash(docker compose run --rm build*)",
+      "Bash(docker compose run --rm artisan build*)",
+      "Bash(docker compose run --rm npm run production*)",
+      "Bash(docker exec * php artisan build*)",
+      "Bash(docker push*)",
+      "Bash(git push*)"
+    ]
+  }
+}
